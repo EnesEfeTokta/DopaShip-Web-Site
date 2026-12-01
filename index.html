@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DopaShip: Fake Shop Simulator — Gerçekçi Alışveriş Simülatörü</title>
+  <meta name="description" content="DopaShip: Fake Shop Simulator ile gerçek para harcamadan Amazon, AliExpress ve Temu tarzı gerçekçi alışveriş deneyimini yaşa. Üyelik yok, tamamen simülasyon." />
+  <link rel="icon" type="image/png" href="icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Announcement Bar -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <span class="top-badge">V2 Geliştiriliyor</span>
+      <span>DopaShip V2 sürümü aktif olarak geliştiriliyor! Yeni özellikler ve Apple App Store çok yakında.</span>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <img src="icon.png" alt="DopaShip Logo" class="brand-logo" />
+        <span>
+          DopaShip
+          <span class="brand-sub">Fake Shop Simulator</span>
+        </span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#ozellikler">Özellikler</a></li>
+        <li><a href="#ekran-goruntuleri">Ekran Görüntüleri</a></li>
+        <li><a href="#v2">V2 Sürümü</a></li>
+        <li><a href="privacy.html">Gizlilik Sözleşmesi</a></li>
+        <li><a href="terms.html">Kullanıcı Politikası</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a
+          href="https://play.google.com/store/apps/details?id=com.enesefetokta.dopaship"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-primary btn-sm"
+        >
+          Google Play'de İndir
+        </a>
+      </div>
+
+      <button class="menu-toggle" aria-label="Menüyü Aç/Kapat" aria-expanded="false">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-pill">
+            <span class="dot-green"></span>
+            Üyelik Sistemi Yok • %100 Sanal Bakiye
+          </div>
+          <h1>Gerçek Para Harcamadan <span>Alışveriş Keyfini</span> Yaşa.</h1>
+          <p class="hero-desc">
+            DopaShip: Fake Shop Simulator, alışveriş duygusunu kullanıcılara gerçekçi olarak yansıtmak için tasarlandı. Kampanyaları keşfet, sepetini doldur, ödemeni sanal bakiyeyle tamamla ve kargonu takip et.
+          </p>
+
+          <div class="store-buttons">
+            <a
+              href="https://play.google.com/store/apps/details?id=com.enesefetokta.dopaship"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary"
+            >
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M3.609 1.814L13.792 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .609-.92zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198l2.807 1.626a1 1 0 0 1 0 1.73l-2.808 1.626L15.206 12l2.492-2.491zM5.864 2.658L16.8 8.99l-2.302 2.302-8.634-8.634z"/>
+              </svg>
+              <span>
+                <span class="store-btn-sub">HEMEN İNDİR</span>
+                <span class="store-btn-main">Google Play</span>
+              </span>
+            </a>
+
+            <div class="btn btn-secondary-disabled" aria-label="Apple App Store Yakında">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.05.62-2.71 1.4-.58.68-1.1 1.79-.96 2.84 1.04.08 2.07-.52 2.71-1.3z"/>
+              </svg>
+              <span>
+                <span class="store-btn-sub">ÇOK YAKINDA</span>
+                <span class="store-btn-main">App Store</span>
+              </span>
+              <span class="coming-soon-pill">Yakında</span>
+            </div>
+          </div>
+
+          <div class="hero-meta">
+            <div class="hero-meta-item">
+              <span class="dot-green"></span>
+              Kayıt / Üyelik Gerektirmez
+            </div>
+            <div class="hero-meta-item">
+              <span class="dot-orange"></span>
+              V2 Sürümü Geliştiriliyor
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-card">
+            <img src="assets/screenshots.jpg" alt="DopaShip Fake Shop Simulator Uygulama Ekran Görüntüleri" />
+            <div class="hero-card-caption">
+              <span>Gerçekçi mağaza deneyimi: Keşif, Sepet &amp; Sipariş Takibi</span>
+              <span class="status-chip">Simülasyon</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="ozellikler" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Neden DopaShip?</span>
+          <h2>Sade, Akıcı ve Gerçekçi Alışveriş Simülasyonu</h2>
+          <p>
+            Popüler e-ticaret uygulamalarından ilham alan arayüzüyle gerçek harcama yapmadan alışveriş tatmini yaşayın.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                <line x1="3" y1="6" x2="21" y2="6"></line>
+                <path d="M16 10a4 4 0 0 1-8 0"></path>
+              </svg>
+            </div>
+            <h3>Zengin Kategori &amp; Kampanyalar</h3>
+            <p>
+              Teknoloji, moda, ev, güzellik ve takı kategorilerinde gezinin; sınırlı süreli kampanyaları ve öne çıkan ürünleri keşfedin.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon green">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="5" width="20" height="14" rx="2"></rect>
+                <line x1="2" y1="10" x2="22" y2="10"></line>
+              </svg>
+            </div>
+            <h3>Sanal Bakiye ile Ödeme</h3>
+            <p>
+              Kredi kartı veya gerçek para olmadan sepetinizi oluşturun, kargo ve vergi özetini görün ve tek dokunuşla sipariş verin.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                <path d="M9 12l2 2 4-4"></path>
+              </svg>
+            </div>
+            <h3>Üyelik Sistemi Yok</h3>
+            <p>
+              Hesap oluşturma, giriş yapma veya kişisel veri paylaşma zorunluluğu yok. Uygulamayı indirin ve doğrudan kullanmaya başlayın.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon green">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="1" y="3" width="15" height="13"></rect>
+                <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon>
+                <circle cx="5.5" cy="18.5" r="2.5"></circle>
+                <circle cx="18.5" cy="18.5" r="2.5"></circle>
+              </svg>
+            </div>
+            <h3>Anlık Sipariş &amp; Kargo Takibi</h3>
+            <p>
+              Sipariş onay ekranı, özel takip numarası (TRACK ID) ve adım adım kargo durumu ile gerçek sipariş hissini yaşayın.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Screenshots Showcase -->
+    <section id="ekran-goruntuleri" class="section showcase-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Uygulama İçi Görünüm</span>
+          <h2>Uçtan Uca Alışveriş Akışı</h2>
+          <p>
+            Ana sayfadan sipariş onayına kadar her adım tanıdık ve sade bir e-ticaret deneyimi sunar.
+          </p>
+        </div>
+
+        <div class="showcase-frame">
+          <img src="assets/screenshots.jpg" alt="DopaShip ekran görüntüleri: Ana sayfa, Kampanyalar, Keşif, Sepet ve Sipariş Onayı" />
+
+          <div class="screen-steps">
+            <div class="screen-step">
+              <span class="screen-step-num">1</span>
+              <h4>Ana Sayfa</h4>
+              <p>Kategoriler ve popüler ürünler</p>
+            </div>
+            <div class="screen-step">
+              <span class="screen-step-num">2</span>
+              <h4>Kampanya Fırsatları</h4>
+              <p>Özel etkinlik ve koleksiyonlar</p>
+            </div>
+            <div class="screen-step">
+              <span class="screen-step-num">3</span>
+              <h4>Keşif Akışı</h4>
+              <p>Yeni ve öne çıkan ürünler</p>
+            </div>
+            <div class="screen-step">
+              <span class="screen-step-num">4</span>
+              <h4>Sepet &amp; Özet</h4>
+              <p>Sanal bakiye ve ödeme özeti</p>
+            </div>
+            <div class="screen-step">
+              <span class="screen-step-num">5</span>
+              <h4>Sipariş Onayı</h4>
+              <p>Takip kodu ve kargo durumu</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- V2 Development Section -->
+    <section id="v2" class="section">
+      <div class="container">
+        <div class="v2-card">
+          <div>
+            <span class="v2-badge">Yol Haritası • Aktif Geliştirme</span>
+            <h2>DopaShip V2 Sürümü Geliştiriliyor</h2>
+            <p>
+              Kullanıcı geri bildirimleriyle DopaShip'i bir üst seviyeye taşıyoruz. Şu anda V2 sürümü üzerinde çalışıyoruz ve çok yakında yeni platformlarla buluşacağız.
+            </p>
+            <a
+              href="https://play.google.com/store/apps/details?id=com.enesefetokta.dopaship"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary"
+            >
+              Mevcut Sürümü Google Play'den İndir
+            </a>
+          </div>
+
+          <ul class="v2-list">
+            <li>
+              <span class="v2-check">✓</span>
+              <span><strong>Apple App Store Desteği:</strong> iPhone ve iPad kullanıcıları için iOS sürümü çok yakında geliyor.</span>
+            </li>
+            <li>
+              <span class="v2-check">✓</span>
+              <span><strong>Yenilenmiş V2 Arayüzü:</strong> Daha akıcı animasyonlar ve geliştirilmiş alışveriş akışı.</span>
+            </li>
+            <li>
+              <span class="v2-check">✓</span>
+              <span><strong>Daha Fazla Ürün &amp; Etkinlik:</strong> Genişletilmiş ürün havuzu ve yeni kampanya simülasyonları.</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom CTA -->
+    <section class="section" style="padding-top: 0;">
+      <div class="container">
+        <div class="cta-box">
+          <img src="icon.png" alt="DopaShip İkonu" />
+          <h2>Hemen Denemeye Hazır mısın?</h2>
+          <p>
+            Üyelik açmadan, gerçek para harcamadan alışveriş simülasyonunun keyfini çıkar.
+          </p>
+          <div class="cta-actions">
+            <a
+              href="https://play.google.com/store/apps/details?id=com.enesefetokta.dopaship"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary"
+            >
+              Google Play'den İndir
+            </a>
+            <span class="btn btn-secondary-disabled">
+              App Store <span class="coming-soon-pill">Yakında</span>
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <img src="icon.png" alt="DopaShip Logo" />
+            <span>DopaShip: Fake Shop Simulator</span>
+          </div>
+          <p class="footer-desc">
+            Alışveriş duygusunu gerçekçi şekilde yansıtan, üyelik sistemi gerektirmeyen ücretsiz simülasyon uygulaması.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Bağlantılar</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Ana Sayfa</a></li>
+            <li><a href="#ozellikler">Özellikler</a></li>
+            <li><a href="#ekran-goruntuleri">Ekran Görüntüleri</a></li>
+            <li><a href="#v2">V2 Geliştirme</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Yasal &amp; İndirme</h4>
+          <ul class="footer-links">
+            <li><a href="privacy.html">Gizlilik Sözleşmesi</a></li>
+            <li><a href="terms.html">Kullanıcı Politikası</a></li>
+            <li>
+              <a href="https://play.google.com/store/apps/details?id=com.enesefetokta.dopaship" target="_blank" rel="noopener noreferrer">
+                Google Play Store
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 DopaShip: Fake Shop Simulator. Tüm hakları saklıdır.</span>
+        <span>Apple App Store çok yakında • V2 geliştiriliyor</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
